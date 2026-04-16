@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahad Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+nav h2 {
+    color: #38bdf8;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #2563eb, #9333ea);
+}
+.hero h1 {
+    font-size: 42px;
+}
+.hero p {
+    margin-top: 10px;
+}
+
+/* Section */
+section {
+    padding: 40px 20px;
+}
+
+/* Cards */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 15px;
+}
+
+/* Gallery */
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 6px;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>Ahad</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#posts">Posts</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Welcome to My Website</h1>
+    <p>HSC Student | Dream Big | Build Future</p>
+</div>
+
+<!-- About -->
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>I am Ahad, a student from Bangladesh. I want to grow and help others succeed.</p>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid gallery">
+        <img src="https://picsum.photos/300?1">
+        <img src="https://picsum.photos/300?2">
+        <img src="https://picsum.photos/300?3">
+        <img src="https://picsum.photos/300?4">
+    </div>
+</section>
+
+<!-- Posts -->
+<section id="posts">
+    <h2>My Posts</h2>
+
+    <div class="card">
+        <h3>My Journey</h3>
+        <p>I am working hard to achieve my dream university.</p>
+    </div>
+
+    <div class="card">
+        <h3>Study Tips</h3>
+        <p>Consistency is the key to success.</p>
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: ahadarafatrahman6@email.com</p>
+        <a href="#" class="btn">Support Me</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Ahad Portfolio</p>
+</footer>
+
+</body>
+</html>
